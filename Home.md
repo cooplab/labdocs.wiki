@@ -4,4 +4,6 @@ Welcome to the Coop Lab wiki!
 
 - [[Git Setup and Links]]
 
+- [[Life in Davis]]
+
 - [[Tea Brewing Protocol]]
