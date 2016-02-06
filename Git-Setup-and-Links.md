@@ -1,6 +1,6 @@
 ## "Gitting" Setup
 
-To collaborate with Git through Github, you'll need to get setup with SSH public keys. Github has excellent documentation on [how to setup your SSH public keys](https://help.github.com/articles/generating-an-ssh-key/). Remember: **do not share your private key!**.
+To collaborate with Git through Github, you'll need to get setup with SSH public keys. Github has excellent documentation on [how to setup your SSH public keys](https://help.github.com/articles/generating-an-ssh-key/). Remember: **do not share your private key!**
 
 ## Collaborating with Git
 
