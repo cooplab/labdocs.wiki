@@ -19,4 +19,5 @@ If you collaborate on a project, chances are programming languages, your OS, and
 You can use `curl` to download these, e.g.
 
     $ curl https://github.com/github/gitignore/blob/master/TeX.gitignore > ~/.gitignore
-    $ curl https://github.com/github/gitignore/blob/master/R.gitignore >> ~/.gitignore   # note >>
+    $ curl https://github.com/github/gitignore/blob/master/R.gitignore >> ~/.gitignore
+    $ # note >> above!
